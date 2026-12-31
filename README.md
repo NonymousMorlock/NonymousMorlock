@@ -61,6 +61,7 @@ Ex Code, Victoria. Nulla Stulta Errorum, Solum Victoria.
 
 <p>
   <a href="https://github.com/serverpod/serverpod/discussions/2456#discussioncomment-19910992" title="Asteroid Identifier"><img src="images/serverpod-asteroid-identifier.svg" alt="Serverpod Asteroid Identifier achievement" width="128"/></a>
+  <a href="https://github.com/serverpod/serverpod/discussions/2456#discussioncomment-20933954" title="Nebula Novice"><img src="images/serverpod-nebula-novice.svg" alt="Serverpod Nebula Novice achievement" width="128"/></a>
 </p>
 
 # 💻 Tech Stack:
